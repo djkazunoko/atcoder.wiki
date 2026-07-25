@@ -4,3 +4,4 @@
 
 ## 問題
 - [ATC001-A](https://atcoder.jp/contests/atc001/tasks/dfs_a)
+- [AOJ1160](https://onlinejudge.u-aizu.ac.jp/problems/1160)
